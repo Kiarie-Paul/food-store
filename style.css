@@ -16,11 +16,11 @@ nav{
 a{
     font-style: italic;
 gap: 20px;
-color: aqua;
+color: rgb(13, 0, 255);
 text-decoration:none ;
 
 }a:hover{
-    color: red;
+    color: #fa0c0c;
 
 }
 .container{
@@ -74,5 +74,5 @@ button {
     cursor: pointer;
 }
 button:hover{
-    background-color: rgba(19, 171, 217, 0.765);
+    background-color: rgba(217, 19, 19, 0.765);
 }
