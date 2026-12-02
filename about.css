@@ -329,3 +329,15 @@ button:hover{
     background: #222;
     transform: scale(1.05);
 }
+body {
+    margin: 100;
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.55),
+        rgba(0, 0, 0, 0.55)
+    ), url("./images.jfif");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: repeat;
+    background-attachment: fixed;
+}
