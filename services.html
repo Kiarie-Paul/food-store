@@ -3,73 +3,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Pizza Card</title>
+    <link rel="stylesheet" href="services.css">
+    <!-- Font Awesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 <body>
-<link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Pizza Card</title>
-
-    <link rel="stylesheet" href="about.css">
-
-    <!-- Font Awesome icons -->
-    <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-</head>
 <nav>
-    <a href="index.html">
-        <i class="fa-solid fa-house"></i> Home
-    </a>
-
-    <a href="about.html">
-        <i class="fa-solid fa-user"></i> About
-    </a>
-
-    <a href="services.html">
-        <i class="fa-solid fa-gear"></i> Services
-    </a>
-
-    <a href="contact.html">
-        <i class="fa-solid fa-envelope"></i> Contact
-    </a>
+    <a href="index.html"><i class="fa-solid fa-house"></i> Home</a>
+    <a href="about.html"><i class="fa-solid fa-user"></i> About</a>
+    <a href="services.html"><i class="fa-solid fa-gear"></i> Services</a>
+    <a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact</a>
 </nav>
- 
-<section class="menu-section">
 
+<section class="menu-section">
     <div class="menu-heading">
         <h1>Our Food Menu</h1>
         <p>Choose your favourite meals and enjoy!</p>
     </div>
 
     <div class="food-container">
-
         <!-- PIZZA CARD -->
         <div class="food-card">
-
             <div class="food-image">
                 <img src="./images/pizza.jpg" alt="Pizza">
                 <span class="food-label">Popular</span>
             </div>
-
             <div class="food-details">
                 <h3>Pepperoni Pizza</h3>
-
                 <p>Fresh pizza with cheese, pepperoni and delicious toppings.</p>
-
                 <div class="food-bottom">
                     <h4>KSh 850</h4>
-
                     <button onclick="addToCart('Pepperoni Pizza', 850)">
-                        <i class="fa-solid fa-cart-plus"></i>
-                        Add To Cart
+                        <i class="fa-solid fa-cart-plus"></i> Add To Cart
                     </button>
                 </div>
             </div>
         </div>
+
         <!-- BURGER CARD -->
         <div class="food-card">
             <div class="food-image">
@@ -82,175 +54,103 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
                 <div class="food-bottom">
                     <h4>KSh 550</h4>
                     <button onclick="addToCart('Cheese Burger', 550)">
-                        <i class="fa-solid fa-cart-plus"></i>
-                        Add To Cart
+                        <i class="fa-solid fa-cart-plus"></i> Add To Cart
                     </button>
                 </div>
             </div>
         </div>
+
         <!-- CHICKEN CARD -->
         <div class="food-card">
             <div class="food-image">
                 <img src="./iages.jfif" alt="Chicken">
                 <span class="food-label">Special</span>
             </div>
-
             <div class="food-details">
                 <h3>Fried Chicken</h3>
-
                 <p>Crispy chicken prepared with delicious spices.</p>
-
                 <div class="food-bottom">
                     <h4>KSh 700</h4>
-
                     <button onclick="addToCart('Fried Chicken', 700)">
-                        <i class="fa-solid fa-cart-plus"></i>
-                        Add To Cart
+                        <i class="fa-solid fa-cart-plus"></i> Add To Cart
                     </button>
                 </div>
             </div>
         </div>
 
-    </div>
-</html>
-</body>
-</div>
-
-    <div class="food-container">
-
-        <!-- PIZZA CARD -->
+        <!-- FRENCH FRIES CARD -->
         <div class="food-card">
-
             <div class="food-image">
-                <img src="./images/Fries.jpg" alt="Pizza">
+                <img src="./images/Fries.jpg" alt="French Fries">
                 <span class="food-label">Popular</span>
             </div>
-
             <div class="food-details">
-                <h3>french Fries</h3>
-
-                <p>Fresh pizza with cheese, pepperoni and delicious toppings.</p>
-
+                <h3>French Fries</h3>
+                <p>Crispy golden fries seasoned to perfection.</p>
                 <div class="food-bottom">
                     <h4>KSh 850</h4>
-
-                    <button onclick="addToCart('Pepperoni Pizza', 850)">
-                        <i class="fa-solid fa-cart-plus"></i>
-                        Add To Cart
+                    <button onclick="addToCart('French Fries', 850)">
+                        <i class="fa-solid fa-cart-plus"></i> Add To Cart
                     </button>
                 </div>
             </div>
         </div>
-        <!-- BURGER CARD -->
+
+        <!-- CHEESE SANDWICH CARD -->
         <div class="food-card">
             <div class="food-image">
-                <img src="./images/sandwich.jpg" alt="Burger">
+                <img src="./images/sandwich.jpg" alt="Cheese Sandwich">
                 <span class="food-label">Best Seller</span>
             </div>
             <div class="food-details">
-                <h3>cheese sandwich (for vegeterians)</h3>
-                <p>Juicy beef burger with fresh vegetables and cheese.</p>
+                <h3>Cheese Sandwich (For Vegetarians)</h3>
+                <p>Fresh vegetables and melted cheese on toasted bread.</p>
                 <div class="food-bottom">
                     <h4>KSh 550</h4>
-                    <button onclick="addToCart('Cheese Burger', 550)">
-                        <i class="fa-solid fa-cart-plus"></i>
-                        Add To Cart
+                    <button onclick="addToCart('Cheese Sandwich', 550)">
+                        <i class="fa-solid fa-cart-plus"></i> Add To Cart
                     </button>
                 </div>
             </div>
         </div>
-        <!-- CHICKEN CARD -->
+
+        <!-- COMBO CARD -->
         <div class="food-card">
             <div class="food-image">
-                <img src="./images/com.jfif" alt="Chicken">
+                <img src="./images/com.jfif" alt="Combo">
                 <span class="food-label">Special</span>
             </div>
-
             <div class="food-details">
-                <h3>combo</h3>
-
+                <h3>Combo</h3>
                 <p>Crispy chicken prepared with delicious spices.</p>
-
                 <div class="food-bottom">
                     <h4>KSh 700</h4>
-
-                    <button onclick="addToCart('Fried Chicken', 700)">
-                        <i class="fa-solid fa-cart-plus"></i>
-                        Add To Cart
+                    <button onclick="addToCart('Combo', 700)">
+                        <i class="fa-solid fa-cart-plus"></i> Add To Cart
                     </button>
                 </div>
             </div>
         </div>
 
-    </div>
-</html>
-</body>
-    <div class="food-container">
-
-        <!-- PIZZA CARD -->
+        <!-- CHICKEN SPECIAL CARD -->
         <div class="food-card">
-
             <div class="food-image">
-                <img src="./images/spe.avif" alt="Pizza">
+                <img src="./images/spe.avif" alt="Chicken Special">
                 <span class="food-label">Popular</span>
             </div>
-
             <div class="food-details">
-                <h3>chicken Special</h3>
-
-                <p>Fresh pizza with cheese, pepperoni and delicious toppings.</p>
-
+                <h3>Chicken Special</h3>
+                <p>Special seasoned chicken platter.</p>
                 <div class="food-bottom">
                     <h4>KSh 1200</h4>
-
-                    <button onclick="addToCart('Pepperoni Pizza', 850)">
-                        <i class="fa-solid fa-cart-plus"></i>
-                        Add To Cart
+                    <button onclick="addToCart('Chicken Special', 1200)">
+                        <i class="fa-solid fa-cart-plus"></i> Add To Cart
                     </button>
                 </div>
             </div>
         </div>
-        <!-- BURGER CARD -->
-        <div class="food-card">
-            <div class="food-image">
-                <img src="./mages.jfif" alt="Burger">
-                <span class="food-label">Best Seller</span>
-            </div>
-            <div class="food-details">
-                <h3>Cheese Burger</h3>
-                <p>Juicy beef burger with fresh vegetables and cheese.</p>
-                <div class="food-bottom">
-                    <h4>KSh 550</h4>
-                    <button onclick="addToCart('Cheese Burger', 550)">
-                        <i class="fa-solid fa-cart-plus"></i>
-                        Add To Cart
-                    </button>
-                </div>
-            </div>
-        </div>
-        <!-- CHICKEN CARD -->
-        <div class="food-card">
-            <div class="food-image">
-                <img src="./iages.jfif" alt="Chicken">
-                <span class="food-label">Special</span>
-            </div>
-
-            <div class="food-details">
-                <h3>Fried Chicken</h3>
-
-                <p>Crispy chicken prepared with delicious spices.</p>
-
-                <div class="food-bottom">
-                    <h4>KSh 700</h4>
-
-                    <button onclick="addToCart('Fried Chicken', 700)">
-                        <i class="fa-solid fa-cart-plus"></i>
-                        Add To Cart
-                    </button>
-                </div>
-            </div>
-        </div>
-
     </div>
-</html>
+</section>
+
 </body>
+</html>

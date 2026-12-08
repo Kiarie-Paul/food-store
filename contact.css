@@ -11,21 +11,33 @@ body {
     line-height: 1.6;
 }
 
+
+/* NAVIGATION BAR */
 nav {
-    background-color: #2c1e16;
-    padding: 15px;
-    text-align: center;
+    height: 75px;
+    background-color: rgba(237, 104, 15, 0.95);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin: 15px 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
 }
 
 nav a {
-    color: #fff;
+    color: white;
     text-decoration: none;
-    margin: 0 15px;
-    font-size: 1.1rem;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: bold;
+    padding: 10px 15px;
+    transition: 0.3s;
 }
 
-nav a:hover, nav a.active {
-    color: #e67e22;
+nav a:hover {
+    color: rgb(18, 12, 1);
+    transform: scale(1.1);
 }
 
 header {
